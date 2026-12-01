@@ -48,7 +48,7 @@
 | [**junc**](https://github.com/ejsergeev/junc) | PipeWire audio routing for Arch Linux & Omarchy: persistent virtual devices (Junctions) and links | Rust |
 | [**omarchy-now-playing**](https://github.com/ejsergeev/omarchy-now-playing) | Now Playing button & popup for the Omarchy bar: artwork, timeline, transport, per-app volume, every MPRIS source | JavaScript |
 | [**libfprint-goodix-gm168sec**](https://github.com/ejsergeev/libfprint-goodix-gm168sec) | libfprint driver for the Goodix GM168SEC fingerprint reader with a host-side SIFT matcher and adaptive learning | QML · Shell |
-| [**dotfiles**](https://github.com/ejsergeev/dotfiles) | My Omarchy setup on a MacBook Pro M1 | Lua · Shell |
+| [**junc-omarchy-plugin**](https://github.com/ejsergeev/junc-omarchy-plugin) | JUNC in the Omarchy bar: Junctions on, the capture dot, and a switch for each | QML · JavaScript |
 
 ## 📊 GitHub stats
 
