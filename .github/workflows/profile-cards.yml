@@ -19,3 +19,4 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           TIME_ZONE: Europe/Paris
+          EXCLUDE_REPOS: shop.local,laravel.local,javascript-learn-basic,ru-my-first-pullrequest,nodejs-package
