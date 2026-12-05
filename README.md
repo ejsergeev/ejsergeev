@@ -56,11 +56,11 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg" />
-  <img height="180" src="profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-  <img height="180" src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Top languages" />
+  <img width="49%" src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Top languages" />
 </picture>
 
 </div>
