@@ -54,11 +54,6 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <img width="100%" src="profile-summary-card-output/github/0-profile-details.svg" alt="Contributions in the last year" />
-</picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg" /><img width="33.33%" src="profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg" /><img width="33.33%" src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Top languages" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg" /><img width="33.33%" src="profile-summary-card-output/github/4-productive-time.svg" alt="Productive time" /></picture>
 
 </div>
